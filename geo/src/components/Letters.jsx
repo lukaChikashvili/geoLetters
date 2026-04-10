@@ -43,12 +43,22 @@ const Letters = () => {
 
   return (
     <div className='w-full h-screen  mt-24 border-t-[0.5] border-gray-300 flex flex-col  items-center justify-center'>
-       <div className='w-3/4 flex flex-wrap items-center gap-12 px-24 py-64 justify-center -mt-40'>
+       <div className='w-3/4 flex flex-wrap items-center gap-10 px-24 py-64 justify-center -mt-52'>
 
           {letters.map((letter) => (
              <div key={letter.id} className='flex'>
                
-                 <h1 className='text-4xl '>{letter.title}</h1>
+                 <h1  className="
+    text-4xl cursor-pointer p-4 rounded-lg
+    border border-transparent leading-px
+
+    transition-all duration-300 ease-out
+
+    hover:border-amber-500 hover:bg-[#F5E9D8]
+    hover:text-black
+    hover:scale-110
+    hover:shadow-lg
+  ">{letter.title}</h1>
              </div>
           ))}
        </div>
