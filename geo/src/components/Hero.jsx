@@ -2,7 +2,7 @@ import React from 'react'
 
 const Hero = () => {
   return (
-    <div className='w-full flex flex-col gap-12 items-center justify-center mt-24'>
+    <div className='w-full flex flex-col gap-12 items-center justify-center mt-24 '>
         <div className='flex items-center gap-4 text-xl bg-[#F5E9D8] border-[0.5] border-amber-500 px-4 py-1 rounded-2xl'>
             <p>Georgian script</p>
             <p>33 letters</p>
