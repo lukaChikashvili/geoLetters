@@ -29,14 +29,7 @@ const Sidebar = () => {
         {id: 24, title: "ყ"},
         {id: 25, title: "შ"},
 
-        {id: 26, title: "ჩ"}, 
-        {id: 27, title: "ც"},
-        {id: 28, title: "ძ"},
-        {id: 29, title: "წ"},
-        {id: 30, title: "ჭ"},
-        {id: 31, title: "ხ"},
-        {id: 32, title: "ჯ"},
-        {id: 33, title: "ჰ"},
+       
     ];
 
   return (
@@ -50,6 +43,14 @@ const Sidebar = () => {
                 </div>
             ))}
         </div>
+
+        <p className='uppercase text-gray-600'>your progress</p>
+
+        <div className="w-full bg-gray-200 rounded-full h-4">
+  <div className="bg-[#D4AF37] h-4 rounded-full" style={{ width: '60%' }}></div>
+
+  <p className='mt-4'>8 of 33 mastered</p>
+       </div>
     </div>
   )
 }
