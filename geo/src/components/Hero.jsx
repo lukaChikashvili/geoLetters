@@ -6,7 +6,7 @@ const Hero = () => {
         <div className='flex items-center gap-4 text-xl bg-[#F5E9D8] border-[0.5] border-amber-500 px-4 py-1 rounded-2xl'>
             <p>Georgian script</p>
             <p>33 letters</p>
-            <p>Ancient alpabet</p>
+            <p>Ancient alphabet</p>
         </div>
 
       
