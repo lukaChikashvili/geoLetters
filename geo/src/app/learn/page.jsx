@@ -6,7 +6,7 @@ const page = () => {
     <div className="flex h-screen">
 
     
-    <div className="w-68 border-r">
+    <div className="w-89 border-r">
       <Sidebar />
     </div>
 
