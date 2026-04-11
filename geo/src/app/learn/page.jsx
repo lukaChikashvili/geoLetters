@@ -1,4 +1,8 @@
+"use client"
+import RightBar from '@/components/RightBar'
 import Sidebar from '@/components/Sidebar'
+import { OrbitControls } from '@react-three/drei'
+import { Canvas } from '@react-three/fiber'
 import React from 'react'
 
 const page = () => {
@@ -6,18 +10,23 @@ const page = () => {
     <div className="flex h-screen">
 
     
-    <div className="w-89 border-r">
+    <div className="w-89 border-r border-r-gray-300">
       <Sidebar />
     </div>
 
  
-    <div className="flex-1 flex items-center justify-center bg-black">
-      <h1 className="text-white">Canvas </h1>
+    <div className="flex-1 flex items-center justify-center ">
+         <Canvas className=''>
+            <OrbitControls />
+             <mesh>
+                 <boxGeometry />
+             </mesh>
+         </Canvas>
     </div>
 
    
-    <div className="w-64 border-l">
-      rightbar
+    <div className="w-72 border-l">
+      <RightBar />
     </div>
 
   </div>

@@ -33,7 +33,7 @@ const Sidebar = () => {
     ];
 
   return (
-    <div className='p-4 flex flex-col gap-4'>
+    <div className='p-4 flex flex-col gap-4 '>
         <p className='uppercase text-gray-600'>All 33 letters</p>
 
         <div className='flex flex-wrap gap-2'>
