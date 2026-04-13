@@ -1,9 +1,11 @@
 "use client"
+import Colors from '@/components/Colors'
 import Letter from '@/components/Letter'
+import Lights from '@/components/Lights'
 import ProtectedRoutes from '@/components/ProtectedRoutes'
 import RightBar from '@/components/RightBar'
 import Sidebar from '@/components/Sidebar'
-import { OrbitControls } from '@react-three/drei'
+import { Environment, OrbitControls } from '@react-three/drei'
 import { Canvas } from '@react-three/fiber'
 import React, { useState } from 'react'
 
@@ -21,10 +23,14 @@ const page = () => {
 
  
     <div className="flex-1 flex items-center justify-center ">
-         <Canvas className=''>
+         <Canvas className='' >
             <OrbitControls />
+            <Lights />
+           
                <Letter  letter={selectedLetter}  />
          </Canvas>
+
+         <Colors />
     </div>
 
    
