@@ -1,5 +1,5 @@
 import { v } from "convex/values"
-import { mutation } from "./_generated/server"
+import { mutation, query } from "./_generated/server"
 
 export const createPost = mutation({
     args: { title: v.string(), body: v.string() },
@@ -16,3 +16,19 @@ export const createPost = mutation({
     }
 });
 
+
+export const getPosts = query({
+    handler: async(ctx) => {
+        return await ctx.db.query("posts").collect();
+    }
+});
+
+
+export const getPostById = query({
+    args: {
+      id: v.id("posts"),
+    },
+    handler: async (ctx, args) => {
+      return await ctx.db.get(args.id);
+    },
+  });
