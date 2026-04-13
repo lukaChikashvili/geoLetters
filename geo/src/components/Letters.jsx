@@ -1,6 +1,8 @@
 import React from 'react'
 
 const Letters = () => {
+
+  
    
     const letters = [
         {id: 1, title: "ა"},

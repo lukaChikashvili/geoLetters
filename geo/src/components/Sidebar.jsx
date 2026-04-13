@@ -1,6 +1,6 @@
 import React from 'react'
 
-const Sidebar = () => {
+const Sidebar = ({ setSelectedLetter }) => {
 
     const letters = [
         {id: 1, title: "ა"},
@@ -39,7 +39,7 @@ const Sidebar = () => {
         <div className='flex flex-wrap gap-2'>
             {letters.map((value) => (
                 <div key={value.id}>
-                    <button className='text-xl   px-5 py-4 border-2 cursor-pointer  border-gray-200 rounded-lg duration-500 ease-in hover:border-2 hover:border-[#D4AF37] hover:bg-gray-100'>{value.title}</button>
+                    <button onClick={() => setSelectedLetter(value.title)} className='text-xl   px-5 py-4 border-2 cursor-pointer  border-gray-200 rounded-lg duration-500 ease-in hover:border-2 hover:border-[#D4AF37] hover:bg-gray-100'>{value.title}</button>
                 </div>
             ))}
         </div>
