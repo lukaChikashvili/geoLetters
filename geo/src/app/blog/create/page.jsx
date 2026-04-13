@@ -1,15 +1,50 @@
 "use client"
 
 import ProtectedRoutes from "@/components/ProtectedRoutes"
-import React, { useState } from "react"
+import { useMutation } from "convex/react"
+import React, { useState, useTransition } from "react"
+import { api } from "../../../../convex/_generated/api"
+import { useRouter } from "next/navigation"
+import { toast } from "react-toastify"
 
 export default function Create() {
-  const [title, setTitle] = useState("")
-  const [content, setContent] = useState("")
+  const [title, setTitle] = useState("");
+  const [content, setContent] = useState("");
+
+  const [isPending, startTransition] = useTransition();
+
+  const router = useRouter();
+
+
+  const mutation = useMutation(api.posts.createPost);
+
 
   const handleSubmit = (e) => {
-    e.preventDefault()
-    console.log({ title, content })
+    e.preventDefault();
+
+    if (!title.trim() || !content.trim()) {
+        toast.error("Fill in the form", {
+            position: "top-right",
+            autoClose: 3000,
+            hideProgressBar: false,
+            closeOnClick: true,
+            pauseOnHover: true,
+            draggable: true,
+            theme: "dark",
+          });
+        return;
+      }
+
+      startTransition(() => {
+        mutation({
+            title: title,
+            body: content
+         });
+         
+         toast.success("your blog was published!");
+
+         router.push("/blog");
+      });
   }
 
   return (
@@ -60,11 +95,19 @@ export default function Create() {
 
              
 
-              <button
+              <button disabled = {isPending}
+                
                 type="submit"
                 className="w-full px-6 py-3 rounded-lg bg-[#D4AF37] text-white font-semibold shadow-md hover:scale-105 hover:shadow-lg transition-all"
               >
-                Publish 🚀
+                {isPending ? (
+    <>
+      <span className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
+      Publishing...
+    </>
+  ) : (
+    "Publish 🚀"
+  )}
               </button>
 
             </div>

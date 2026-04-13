@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import { ClerkProvider } from "@clerk/nextjs";
 import ConvexClientProvider from "@/components/ConvexClientProvider";
 import { UserProvider } from "@/context/UserContext";
+import { ToastContainer } from "react-toastify";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,6 +36,7 @@ export default function RootLayout({ children }) {
         <ConvexClientProvider>
         <Header />
             {children}
+            <ToastContainer />
         </ConvexClientProvider>
         </ClerkProvider>
         </UserProvider>
