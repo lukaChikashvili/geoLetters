@@ -9,4 +9,4 @@ export default defineSchema({
         body: v.string(),
         authorId: v.string(),
     })
-})
+});
