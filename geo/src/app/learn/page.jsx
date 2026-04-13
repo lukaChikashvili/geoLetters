@@ -25,7 +25,7 @@ const page = () => {
     </div>
 
    
-    <div className="w-72 border-l">
+    <div className="w-72 border-l border-l-gray-300">
       <RightBar />
     </div>
 

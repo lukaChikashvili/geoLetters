@@ -2,6 +2,7 @@ import { Sun } from 'lucide-react';
 import React from 'react'
 import logo from '../assets/logo.png'
 import Image from 'next/image';
+import Link from 'next/link';
 
 const Header = () => {
     
@@ -34,7 +35,7 @@ const Header = () => {
           </div>
 
           <div>
-             <button className='Btn'>Start free</button>
+             <Link href = "/auth/sign-up" className='Btn'>Start free</Link>
           </div>
        </div>
 
