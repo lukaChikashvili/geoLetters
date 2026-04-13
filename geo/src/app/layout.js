@@ -29,8 +29,11 @@ export default function RootLayout({ children }) {
        
       <body className="min-h-full flex flex-col">
         <ClerkProvider>
-      <Header />
-        <ConvexClientProvider>{children}</ConvexClientProvider>
+      
+        <ConvexClientProvider>
+        <Header />
+            {children}
+        </ConvexClientProvider>
         </ClerkProvider>
         </body>
      

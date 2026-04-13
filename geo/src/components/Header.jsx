@@ -1,10 +1,15 @@
+"use client"
+
 import { Sun } from 'lucide-react';
 import React from 'react'
 import logo from '../assets/logo.png'
 import Image from 'next/image';
-import Link from 'next/link';
+import { useConvexAuth } from 'convex/react';
+import { SignInButton } from '@clerk/nextjs';
 
 const Header = () => {
+
+   const {isAuthenticated, isLoading } = useConvexAuth();
     
     const links = [
         {id: 1, link: "/", title: "Learn"},
@@ -34,9 +39,14 @@ const Header = () => {
           <Sun />
           </div>
 
-          <div>
-             <Link href = "/auth/sign-up" className='Btn'>Start free</Link>
-          </div>
+         
+          {!isAuthenticated && !isLoading && (
+             <>
+               <SignInButton mode = "modal">
+                  <button className='Btn'>Start Free</button>
+               </SignInButton>
+             </>
+          )}
        </div>
 
 
