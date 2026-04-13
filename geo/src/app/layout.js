@@ -3,6 +3,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import { ClerkProvider } from "@clerk/nextjs";
 import ConvexClientProvider from "@/components/ConvexClientProvider";
+import { UserProvider } from "@/context/UserContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,6 +29,7 @@ export default function RootLayout({ children }) {
   
        
       <body className="min-h-full flex flex-col">
+        <UserProvider>
         <ClerkProvider>
       
         <ConvexClientProvider>
@@ -35,6 +37,7 @@ export default function RootLayout({ children }) {
             {children}
         </ConvexClientProvider>
         </ClerkProvider>
+        </UserProvider>
         </body>
      
     </html>

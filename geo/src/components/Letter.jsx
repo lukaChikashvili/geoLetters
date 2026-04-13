@@ -1,9 +1,10 @@
+import { UserContext } from '@/context/UserContext'
 import { Float, Html, Text3D } from '@react-three/drei'
-import React from 'react'
+import React, { useContext } from 'react'
 
 const Letter = ({ letter }) => {
     
-    
+    const { color } = useContext(UserContext);
 
 
   return (
@@ -18,7 +19,7 @@ const Letter = ({ letter }) => {
       bevelSegments={5} position = {[-3, -2.5, -2]} >
          { letter }
 
-         <meshBasicMaterial color = "#DD9E59"
+         <meshBasicMaterial color = {color}
         
         
       />
