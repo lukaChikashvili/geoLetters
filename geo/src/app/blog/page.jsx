@@ -8,7 +8,7 @@ export default async function BlogPage () {
     
     const data = await fetchQuery(api.posts.getPosts);
 
-    
+
 
     return (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-6 md:px-12 mt-24">
@@ -42,7 +42,7 @@ export default async function BlogPage () {
                 <span className="text-xs text-gray-500">Read more →</span>
       
                 <button className="text-sm px-3 py-1 rounded-lg border border-[#2a2a2a] text-gray-300 hover:border-[#D4AF37] hover:text-[#D4AF37] transition">
-                  Open
+                  <Link href = {`/blog/${value._id}`}>Open</Link>
                 </button>
               </div>
             </div>
