@@ -16,7 +16,7 @@ const Letter = ({ letter }) => {
       bevelEnabled
       bevelThickness={0.7}
       bevelSize={0.02}
-      bevelSegments={5} position = {[-3, -2.5, -2]} >
+      bevelSegments={5} position = {[-3, -2, -2]} >
          { letter }
 
          <meshBasicMaterial color = {color}

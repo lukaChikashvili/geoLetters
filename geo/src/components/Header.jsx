@@ -23,6 +23,7 @@ const Header = () => {
         {id: 2, link: "/", title: "Pricing"},
         {id: 3, link: "/", title: "About"},
         {id: 4, link: "/", title: "3D environment"},
+        {id: 5, link: "/blog", title: "Blog"},
     ];
 
     const learnLinks = [
