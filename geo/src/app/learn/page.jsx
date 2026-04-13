@@ -1,4 +1,5 @@
 "use client"
+import Letter from '@/components/Letter'
 import ProtectedRoutes from '@/components/ProtectedRoutes'
 import RightBar from '@/components/RightBar'
 import Sidebar from '@/components/Sidebar'
@@ -20,9 +21,7 @@ const page = () => {
     <div className="flex-1 flex items-center justify-center ">
          <Canvas className=''>
             <OrbitControls />
-             <mesh>
-                 <boxGeometry />
-             </mesh>
+               <Letter />
          </Canvas>
     </div>
 
