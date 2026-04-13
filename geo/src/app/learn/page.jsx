@@ -1,4 +1,5 @@
 "use client"
+import ProtectedRoutes from '@/components/ProtectedRoutes'
 import RightBar from '@/components/RightBar'
 import Sidebar from '@/components/Sidebar'
 import { OrbitControls } from '@react-three/drei'
@@ -7,6 +8,7 @@ import React from 'react'
 
 const page = () => {
   return (
+    <ProtectedRoutes>
     <div className="flex h-screen">
 
     
@@ -30,6 +32,7 @@ const page = () => {
     </div>
 
   </div>
+  </ProtectedRoutes>
   )
 }
 
